@@ -11,5 +11,6 @@ public class Main {
         javaPhilosophy.setPublicationYear(2021);
 
         System.out.println(javaPhilosophy);
+        System.out.println("end");
     }
 }
